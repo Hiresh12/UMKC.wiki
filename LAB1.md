@@ -37,3 +37,7 @@ SIFT applied on both the images of different scale and common features are ident
 Image after SIFT Extraction and Circle denotes a feature and size of the circle denotes scale (sigma value)
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB1/Screenshots/13.png)
 
+## Youtube Video: 
+
+https://www.youtube.com/watch?v=KxiIYH9fjQU&feature=youtu.be
+
