@@ -1,4 +1,4 @@
-                                                #  BIG DATA ANALYTICS AND APPLICATIONS
+# BIG DATA ANALYTICS AND APPLICATIONS
 
 # Team 3 :SINEW <br>
 # Team Members :<br>
