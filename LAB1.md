@@ -11,7 +11,7 @@ Veeresh Thotigar – 26<br>
 To collect dataset related to the project theme and extract the captions for each image in a file and perform NLP (Tokenization and Lemmatization) on the captions and store it in a file and filter images based on the project theme and store it in separate file. And to perform SIFT feature extraction on the images.   <br>
 # Project Theme : Indoor Activities <br>
 Objects to be detected from Images : Kitchen, Door, Television.<br>
-Code Implementation :<br>
+## Code Implementation :<br>
 ### Below code is to read captions from a file and perform Tokenization and Lemmatization. 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB1/Screenshots/1.png)
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB1/Screenshots/2.png)
