@@ -43,4 +43,10 @@ Sending the expected and actual captions of the images to the BLEU, CIDER, METEO
 # ROGUE<br>
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB2/screenshots/12.png)
 
+# Video
+https://youtu.be/8hq7Z4AGpmk
+
+# Reference
+https://github.com/salaniz/pycocoevalcap
+
 
