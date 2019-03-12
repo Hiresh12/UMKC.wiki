@@ -1,6 +1,6 @@
-BIG DATA ANALYTICS AND APPLICATIONS
+BIG DATA ANALYTICS AND APPLICATIONS<br>
 
-Hiresh Jakkala Bhaskar – 8
+Hiresh Jakkala Bhaskar – 8<br>
 Anvesh Mandadi – 17
 AIM :
 To Generate 4 captions for each image in our dataset using Show and Tell Model and report the precision of the model in BLEU, CIDER, METEOR and ROGUE measures.
