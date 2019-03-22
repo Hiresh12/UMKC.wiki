@@ -6,6 +6,10 @@
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/Categories.JPG)
 
 ## Hyper Parameters:
+### Values Changed:
+* Beta1- 0.7
+* Beta2-0.88
+* Stop Learning- 1.20
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/Hyper%20Parameters.JPG)
 
 ## Code Change for other Algorithm:
