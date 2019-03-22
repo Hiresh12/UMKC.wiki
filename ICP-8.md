@@ -17,3 +17,10 @@ K-Means Clustering:
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/2.JPG)
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/3.JPG)
 ![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/4.JPG)
+
+Spectral Clustering:
+
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/1_Spectral.JPG)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/2_Spectral.JPG)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/3_Spectral.JPG)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP8/Screenshots/4_Spectral.JPG)
