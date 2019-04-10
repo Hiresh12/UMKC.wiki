@@ -10,7 +10,7 @@
 
 ### Network Structure:
 
-## Number of Neurons:
+### Number of Neurons:
 ### Encoder:
 * Hidden layer 1:600
 * Hidden layer 2:500
