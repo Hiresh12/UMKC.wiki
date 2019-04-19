@@ -10,6 +10,10 @@
 
 ### Testing
 
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP10/Documents/RF_Testing.PNG)
+
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/ICP10/Documents/RF_Testing1.PNG)
+
 ### Naïve Bayes
 
 ### Testing
