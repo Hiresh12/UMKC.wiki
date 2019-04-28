@@ -22,34 +22,34 @@
 
 * SIFT Feature Extraction and store it in sift_feature.pkl file
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/2.png)
 
 * Loading Captions and creating Vocabulary
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/3.png)
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/4.png)
 
 * Develop Model
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/5.png)
 
 * Generate Captions for the test data
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/6.png)
 
 * Computing performance of the model
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/7.png)
 
 ### Sample Test images:
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/8.png)
 
 ### Sample Captions:
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/9.png)
 
 ### Performance of the model (BLEU):
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/1.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CS5542%20-%20Big%20Data%20Analytics%20and%20Apps/LAB4/Documents/10.png)
