@@ -1,18 +1,22 @@
 # ICP 1 - Deep Learning with PyTorch
 ## Exercise 1 :
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/1.png)
+
 Randomly initialized the weight and bias values and used torch.sum for sum the values and * for multiplication as shown below
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/2.png)
 ## Exercise 2 :
+
 Used torch.matmul function to do matrix multiplication and torch.sum for sum the values
  ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/3.png)
 
 ## Exercise 3 :
+
 Used torch.matmul function for matrix multiplication and activation function to get the output in range of 0-1 or -1 to 1. The output is stored in the hidden1 variable.
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/4.png)
 
 ## Exercise 4 :
+
 Flattened the images using the function reshape();
 created random weight and bias for input of size 784 and 256 and did matmul of input and W1 and sum with bias to get hidden layer and send that to sigmoid activation function and did the same for hidden layer and W2, B2 to get the output layer
 
@@ -20,6 +24,7 @@ created random weight and bias for input of size 784 and 256 and did matmul of i
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/5.png)
 
 ## Exercise 5:
+
 Softmax function is the ratio of exponential of x to the total sum of all the exponential of x
 i.e, torch.exp(x)/torch.exp(x).sum(dim=1).reshape(64,1)
 used dim=1 to perform sum operation on column
@@ -27,6 +32,7 @@ used dim=1 to perform sum operation on column
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/6.png)
 
 ## Exercise 6:
+
 nn.linear() is th function used to perform linear transformation and used ReLu(Rectified Linear Unit) activation function (f.Relu) and for output layer used softmax activation function
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/7.png)
@@ -55,6 +61,7 @@ You can see below the loss is getting reduced for each epoch,
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/13.png)
 
 ## Fashion MNIST:
+
 I have created a network with 3 hidden layers (256 units, 128 units and 64 units) and output layer of 10 units and used relu activation function for hidden layers and logSoftmax for output layer
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/14.png)
