@@ -74,3 +74,7 @@ I have trained the model for 5 epochs and for each epoch I calculated the loss f
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201/Documents/16.png)
 
+Github : https://github.com/Hiresh12/UMKC/tree/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP%201
+
+youtube : https://www.youtube.com/watch?v=mp4gZzpSb0I&feature=youtu.be
+
