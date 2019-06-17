@@ -44,9 +44,10 @@ And to load the state dict in to the network, you do model.load_state_dict(state
 model.load_state_dict(state_dict)
 
 We need to define the network with correct tensor sizes to load the model,
-# Try this
+
 model = Network(784, 10, [400, 200, 100])
-# This will throw an error because the tensor sizes are wrong!
+
+This will throw an error because the tensor sizes are wrong!
 model.load_state_dict(state_dict)
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP2/Documents/8.png)
