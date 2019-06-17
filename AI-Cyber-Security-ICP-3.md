@@ -4,9 +4,9 @@
 Differential Privacy ensures that the DL algorithms learns only what is is supposed to learn from the data while ignoring what it is not supposed to learn from the data
 
 ## Create a Simple Database
-num_entries = 5000
+`num_entries = 5000
 
-db = torch.rand(num_entries) > 0.5
+db = torch.rand(num_entries) > 0.5`
 
 ## Creating Parallel DB
 
@@ -29,7 +29,7 @@ db = torch.rand(num_entries) > 0.5
 
 ## Perform a differencing attack using the sum query on row 10
 
-db,pdbs = get_db_and_parallel(10)
+`db,pdbs = get_db_and_parallel(10)`
 
 ## creating parallel DB on row 10
 
