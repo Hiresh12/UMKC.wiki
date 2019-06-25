@@ -34,7 +34,7 @@ Observe the mean values for different range of noise and DB size values:
 
 Observation Looks like,
 
-![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/LAB1/Documents/7.png)
+![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/LAB1/Documents/7.PNG)
 
 ## Conclusion:
 From the above observation we can conclude that,
