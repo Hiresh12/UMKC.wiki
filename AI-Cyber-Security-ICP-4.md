@@ -1,9 +1,11 @@
-ICP4
-Local Differential Privacy
+# ICP4
+## Local Differential Privacy
 LDP is a type of differential privacy by adding some randomness to the data while collecting from the individuals
+
 For example collecting data from the people using 2 coins flip and rules are,
-If 1st coin is head – record honest value
-Else if 2nd coin is head – mean yes to the question else no.
+* If 1st coin is head – record honest value
+* Else if 2nd coin is head – mean yes to the question else no.
+
 Below is the code snippet to create original DB and augmented DB based on the coin rule discussed above,
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP4/Documents/1.png)
