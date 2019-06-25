@@ -40,3 +40,6 @@ Results for DB size of 100000
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP4/Documents/8.png)
 
+## Conclusion:
+
+From the above results we can conclude that the accuracy of the data increases with increase in DB size and we can conclude that the LDP is good for large amount of data.
