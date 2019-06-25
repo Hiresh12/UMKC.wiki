@@ -1,9 +1,13 @@
-ICP5
- global differential privacy 
+# ICP5
+## Global differential privacy 
+
 In LDP we are adding randomness to the data, but in global differential privacy, some noise will be added to the result of the aggregated function. That it ensures the accuracy of the results are maintained well than LDP.
+
 The amount of noise to be added to the result is to be decided based on the epsilon value,
 Which in-turn will be decided by the sensitivity of the function over the data and by the laplace method
+
 We will see in implementation,
+
 Creating DB and parallel DB , and defining the sum function as query,
 
 ![](https://github.com/Hiresh12/UMKC/blob/master/CSEE5590%20-%20AI%20Cyber%20Security/ICP5/Documents/1.png)
