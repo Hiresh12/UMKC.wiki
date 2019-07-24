@@ -3,21 +3,27 @@ Lab Assignment -2
 Introduction:
 
 In today’s world, privacy in machine learning becomes a major concern. How we are going to ensure the security for the user’s data in real world. There are so many ways to attack a machine learning model. We are going to discuss about Membership Inference attack. The term membership inference attack determines if particular data was present in training dataset of model while black box access is provided.
+
 Objective:- 
+
 Implementing Membership Inference attack on target model here
 1.	Creating first shadow model which holds same architecture as of target model but trained with different dataset .
 2.	Creating second shadow model which holds same dataset used to train target model, but architecture is different in comparison to target
+
 Methods:-
  
 •	Creation of shadow model 
 •	Creation of attack model 
 •	Attacking target using attack model 
 •	Calculating the precision and recall
+
 Datasets:- 
 
 •	CIFAR10 from torch vision datasets 
 •	STL10 from torch vision datasets
+
 Workflow:- 
+
 1.
 Training the target, shadow model on common dataset and common architecture. 
 Dataset Change for Shadow Model: Downloading STL10 dataset for shadow model training
